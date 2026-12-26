@@ -19,6 +19,7 @@ main{padding:20px 24px 12px}
 h1,h2{font-family:Fraunces,ui-serif,Georgia,serif;font-weight:800;text-wrap:balance;overflow-wrap:break-word}
 h1{font-size:clamp(30px,7vw,42px);line-height:1.12;margin:8px 0 6px}
 h2{font-size:22px;line-height:1.25;margin:0 0 6px}
+h3{margin:14px 0 2px;font-size:17px;font-weight:700;line-height:1.35;color:var(--vurgu)}
 :is([lang=ar],[lang=fa],[lang=ur],[lang=bn],[lang=zh-Hans]) :is(h1,h2){font-family:system-ui,sans-serif}
 [lang=ur] body{line-height:1.9}
 [lang=ur] :is(h1,h2){line-height:1.6}
